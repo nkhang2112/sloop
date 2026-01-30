@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sloop — About</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span class="brand-name">Sloop</span></a>
+      <nav class="nav-links">
+        <a href="partners.html">Partners</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html" style="background:rgba(255,255,255,.65);">About</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="become-a-partner.html">Become a Partner →</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="container mobile-panel">
+      <a href="partners.html">Partners</a>
+      <a href="how-it-works.html">How it Works</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="become-a-partner.html" style="width:100%; margin-top:10px;">Become a Partner →</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <h1>About Sloop</h1>
+        <p>Sloop partners with elite golf courses to produce premium custom hats designed to elevate the pro-shop experience—course-first design, quiet branding, and consistent quality.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:18px;">
+      <div class="container">
+        <div class="split">
+          <div class="panel">
+            <h3>What we do</h3>
+            <p>We design, produce, and deliver high-end hats that represent your course identity with restraint and precision.</p>
+            <ul class="bullets">
+              <li>Course-first design direction</li>
+              <li>Premium silhouettes and materials</li>
+              <li>Clean embroidery / patch execution</li>
+              <li>Pro-shop-ready presentation</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Our approach</h3>
+            <p>Modern luxury is consistency: great materials, disciplined design, and reliable delivery.</p>
+            <ul class="bullets">
+              <li>Understated brand presence</li>
+              <li>Consistency across batches</li>
+              <li>Small runs → expand on sell-through</li>
+              <li>Clear process & timelines</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <h2 style="margin-bottom:8px;">A design-forward partner for pro shops.</h2>
+          <p>If your shop cares about presentation, we'll fit right in.</p>
+          <a class="btn" href="become-a-partner.html">Become a Partner →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark"></span><span class="brand-name">Sloop</span></div>
+        <small>Premium custom hats for elite golf pro shops.</small>
+      </div>
+      <div><small>© <span id="year"></span> Sloop</small></div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

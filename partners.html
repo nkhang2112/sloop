@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sloop — Partners</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span class="brand-name">Sloop</span></a>
+      <nav class="nav-links">
+        <a href="partners.html" style="background:rgba(255,255,255,.65);">Partners</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="become-a-partner.html">Become a Partner →</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="container mobile-panel">
+      <a href="partners.html">Partners</a>
+      <a href="how-it-works.html">How it Works</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="become-a-partner.html" style="width:100%; margin-top:10px;">Become a Partner →</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="container">
+        <h1>Partners</h1>
+        <p>Trusted by prestigious golf courses across California. Each partnership is designed course-first, with pro-shop-ready retail presentation.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:18px;">
+      <div class="container">
+        <div class="grid">
+          <article class="card" id="cordevalle" style="grid-column: span 6;">
+            <div class="card-media">
+              <div style="width:100%;height:100%;background:#ddd;display:flex;align-items:center;justify-content:center;color:#666;">CordeValle Course</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title">CordeValle</div>
+              <div class="card-sub">San Martin, California</div>
+              <p>Designed in collaboration with the pro shop—understated branding, everyday wearability.</p>
+              <a class="card-link" href="become-a-partner.html">Request a similar program <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="card" id="pasatiempo" style="grid-column: span 6;">
+            <div class="card-media">
+              <div style="width:100%;height:100%;background:#ddd;display:flex;align-items:center;justify-content:center;color:#666;">Pasatiempo Course</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title">Pasatiempo</div>
+              <div class="card-sub">Santa Cruz, California</div>
+              <p>Built for retail—clean logo execution with premium materials and consistent embroidery.</p>
+              <a class="card-link" href="become-a-partner.html">Request a similar program <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="card" style="grid-column: span 12;">
+            <div class="card-media">
+              <div style="width:100%;height:100%;background:#ddd;display:flex;align-items:center;justify-content:center;color:#666;">Golf Course Morning Light</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title">More partnerships soon</div>
+              <div class="card-sub">California</div>
+              <p>We're expanding selectively. If you're a pro shop buyer or course operator, we'd love to talk.</p>
+              <a class="btn btn-primary" href="become-a-partner.html">Become a Partner →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark"></span><span class="brand-name">Sloop</span></div>
+        <small>Premium custom hats for elite golf pro shops.</small>
+      </div>
+      <div>
+        <small><a href="become-a-partner.html">Become a Partner</a></small><br/>
+        <small>© <span id="year"></span> Sloop</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
